@@ -1,1 +1,2 @@
-#Message: Hello worldgit init!
+#Message: Hello world!!!
+#Message: Goodbye world!!!
